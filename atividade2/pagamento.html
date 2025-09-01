@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lojinha - Pagamento</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="products-container-wrapper">
+        <div class="page-header">
+            <h1>Lojinha</h1>
+            <p>Finalize seu pagamento</p>
+        </div>
+
+
+        <div class="payment-form">
+            <h2>Dados do Cartão de Crédito</h2>
+            
+            <form id="paymentForm">
+                <div class="form-group">
+                    <label for="cardBrand">Bandeira do Cartão:</label>
+                    <select id="cardBrand" name="cardBrand" required>
+                        <option value="">Selecione a bandeira</option>
+                        <option value="visa">Visa</option>
+                        <option value="mastercard">Mastercard</option>
+                        <option value="amex">American Express</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="cardNumber">Número do Cartão:</label>
+                    <input type="text" id="cardNumber" name="cardNumber" placeholder="0000 0000 0000 0000" maxlength="19" required>
+                </div>
+
+                <div class="card-row">
+                    <div class="form-group">
+                        <label for="expiryDate">Data de Expiração:</label>
+                        <input type="text" id="expiryDate" name="expiryDate" placeholder="MM/AA" maxlength="5" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="cvv">Código de Segurança (CVV):</label>
+                        <input type="text" id="cvv" name="cvv" placeholder="123" maxlength="4" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="cardholderName">Nome impresso no cartão:</label>
+                    <input type="text" id="cardholderName" name="cardholderName" placeholder="Nome completo conforme impresso no cartão" required>
+                </div>
+
+
+                <div class="button-group">
+                    <button type="button" onclick="window.location.href='confirmacao.html'" class="btn-primary btn-large">Finalizar</button>
+                    <button type="button" onclick="window.location.href='produtos.html'" class="btn-secondary">Voltar aos Produtos</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lojinha - Cadastro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="register-form">
+            <h1>Cadastro de Novo Usuário</h1>
+            
+            <form id="cadastroForm">
+                <div class="form-group">
+                    <label for="nome">Nome:</label>
+                    <input type="text" id="nome" name="nome" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="cpf">CPF:</label>
+                    <input type="text" id="cpf" name="cpf" pattern="\d{3}\.\d{3}\.\d{3}-\d{2}" placeholder="000.000.000-00" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">E-mail:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="profissao">Profissão:</label>
+                    <input type="text" id="profissao" name="profissao" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="dataNascimento">Data de Nascimento:</label>
+                    <input type="date" id="dataNascimento" name="dataNascimento" required>
+                </div>
+                
+                <h3>Endereço</h3>
+                
+                <div class="form-group">
+                    <label for="logradouro">Logradouro:</label>
+                    <input type="text" id="logradouro" name="logradouro" placeholder="Rua, Avenida, etc." required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="numero">Número:</label>
+                    <input type="number" id="numero" name="numero" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="quadra">Quadra:</label>
+                    <input type="text" id="quadra" name="quadra">
+                </div>
+                
+                <div class="form-group">
+                    <label for="lote">Lote:</label>
+                    <input type="text" id="lote" name="lote">
+                </div>
+                
+                <div class="form-group">
+                    <label for="bairro">Bairro:</label>
+                    <input type="text" id="bairro" name="bairro" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="cep">CEP:</label>
+                    <input type="text" id="cep" name="cep" pattern="\d{5}-\d{3}" placeholder="00000-000" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="cidade">Cidade:</label>
+                    <select id="cidade" name="cidade" required>
+                        <option value="">Selecione uma cidade</option>
+                        <option value="Goiânia">Goiânia</option>
+                        <option value="Aparecida de Goiânia">Aparecida de Goiânia</option>
+                        <option value="Anápolis">Anápolis</option>
+                        <option value="Rio Verde">Rio Verde</option>
+                        <option value="Luziânia">Luziânia</option>
+                        <option value="Águas Lindas de Goiás">Águas Lindas de Goiás</option>
+                        <option value="Valparaíso de Goiás">Valparaíso de Goiás</option>
+                        <option value="Trindade">Trindade</option>
+                        <option value="Formosa">Formosa</option>
+                        <option value="Novo Gama">Novo Gama</option>
+                        <option value="Itumbiara">Itumbiara</option>
+                        <option value="Senador Canedo">Senador Canedo</option>
+                        <option value="Catalão">Catalão</option>
+                        <option value="Jataí">Jataí</option>
+                        <option value="Planaltina">Planaltina</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="estado">Estado:</label>
+                    <select id="estado" name="estado" required>
+                        <option value="">Selecione um estado</option>
+                        <option value="AC">Acre</option>
+                        <option value="AL">Alagoas</option>
+                        <option value="AP">Amapá</option>
+                        <option value="AM">Amazonas</option>
+                        <option value="BA">Bahia</option>
+                        <option value="CE">Ceará</option>
+                        <option value="DF">Distrito Federal</option>
+                        <option value="ES">Espírito Santo</option>
+                        <option value="GO" selected>Goiás</option>
+                        <option value="MA">Maranhão</option>
+                        <option value="MT">Mato Grosso</option>
+                        <option value="MS">Mato Grosso do Sul</option>
+                        <option value="MG">Minas Gerais</option>
+                        <option value="PA">Pará</option>
+                        <option value="PB">Paraíba</option>
+                        <option value="PR">Paraná</option>
+                        <option value="PE">Pernambuco</option>
+                        <option value="PI">Piauí</option>
+                        <option value="RJ">Rio de Janeiro</option>
+                        <option value="RN">Rio Grande do Norte</option>
+                        <option value="RS">Rio Grande do Sul</option>
+                        <option value="RO">Rondônia</option>
+                        <option value="RR">Roraima</option>
+                        <option value="SC">Santa Catarina</option>
+                        <option value="SP">São Paulo</option>
+                        <option value="SE">Sergipe</option>
+                        <option value="TO">Tocantins</option>
+                    </select>
+                </div>
+                
+                <div class="button-group">
+                    <button type="button" id="salvarBtn" class="btn-primary">Salvar</button>
+                    <button type="button" onclick="window.location.href='index.html'" class="btn-secondary">Cancelar</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="script-cadastro.js"></script>
+</body>
+</html>
